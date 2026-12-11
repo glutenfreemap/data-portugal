@@ -1,0 +1,13 @@
+{
+  "name": "Seia",
+  "address": [
+    "Seia",
+    "Avenida Dr. Afonso Costa",
+    "6270-481 Seia"
+  ],
+  "region": "guarda",
+  "position": {
+    "lat": 40.42036,
+    "lng": -7.705969
+  }
+}
