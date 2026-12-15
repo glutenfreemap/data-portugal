@@ -1,0 +1,13 @@
+{
+  "name": "Vialonga",
+  "address": [
+    "Vialonga",
+    "Rua José Manuel de Oliveira Antunes",
+    "2625-666 Vialonga"
+  ],
+  "region": "lisboa",
+  "position": {
+    "lat": 38.873235,
+    "lng": -9.075973
+  }
+}
