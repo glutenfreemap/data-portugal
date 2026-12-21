@@ -1,0 +1,13 @@
+{
+  "name": "Santa Catarina",
+  "address": [
+    "Porto",
+    "Rua de Santa Catarina, 417",
+    "4000-452 Porto"
+  ],
+  "region": "porto",
+  "position": {
+    "lat": 41.149968,
+    "lng": -8.605855
+  }
+}
