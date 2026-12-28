@@ -1,0 +1,13 @@
+{
+  "name": "Covilhã City Center",
+  "address": [
+    "Covilhã",
+    "Alameda Pêro da Covilhã, Loja 9",
+    "6200-507 Covilhã"
+  ],
+  "region": "castelo-branco",
+  "position": {
+    "lat": 40.266615,
+    "lng": -7.503495
+  }
+}
