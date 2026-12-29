@@ -1,0 +1,13 @@
+{
+  "name": "Évora Muralhas",
+  "address": [
+    "Évora",
+    "Rua Dr. António José de Almeida, 2",
+    "7005-297 Évora"
+  ],
+  "region": "evora",
+  "position": {
+    "lat": 38.566295,
+    "lng": -7.902656
+  }
+}
