@@ -1,0 +1,13 @@
+{
+  "name": "Sobreda",
+  "address": [
+    "Sobreda",
+    "Rua General Humberto Delgado, 79",
+    "2815-848 Almada"
+  ],
+  "region": "setubal",
+  "position": {
+    "lat": 38.640718,
+    "lng": -9.174654
+  }
+}
