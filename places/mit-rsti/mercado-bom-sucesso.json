@@ -1,0 +1,13 @@
+{
+  "name": "Mercado Bom Sucesso",
+  "gid": "ChIJhUgLkjdlJA0RMwJJocgcS4g",
+  "address": [
+    "Praça do Bom Sucesso 74-90 banca nº B2.2",
+    "4150-145 Porto"
+  ],
+  "region": "porto",
+  "position": {
+    "lat": 41.1557892,
+    "lng": -8.6293113
+  }
+}
