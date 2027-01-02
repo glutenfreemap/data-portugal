@@ -1,0 +1,13 @@
+{
+  "name": "Maia",
+  "gid": "ChIJmRvvC7BnJA0RqYngzJ4Ew7o",
+  "address": [
+    "R. Dr. Carlos Pires Felgueiras 484",
+    "4470-157 Maia"
+  ],
+  "region": "porto",
+  "position": {
+    "lat": 41.2284493,
+    "lng": -8.6226025
+  }
+}
